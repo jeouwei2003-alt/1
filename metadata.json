@@ -1,0 +1,6 @@
+{
+  "name": "从高四到永远",
+  "description": "一份送给小兔子的浪漫礼物，记录从小猴子与小兔子在高四相遇，历经大学异地恋、研究生、结婚、到女儿出生的甜蜜治愈陪伴之旅。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
